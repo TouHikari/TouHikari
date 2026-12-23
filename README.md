@@ -31,13 +31,13 @@
 - [**XT the Dungeoner**](https://github.com/XT-the-Dungeoner/xt-the-dungeoner): Roguelike 游戏 | 自研 ECS 引擎 | JavaFX
 
 <p align="center">
-  <img alt="TouHikari's GitHub Stats" src="https://github-readme-stats-six-ochre-79.vercel.app/api?username=TouHikari&count_private=true&show_icons=true&card_width=300&border_radius=10&theme=radical&v=20261025" />
+  <img alt="TouHikari's GitHub Stats" src="https://github-readme-stats-six-ochre-79.vercel.app/api?username=TouHikari&count_private=true&show_icons=true&card_width=300&border_radius=10&theme=radical&v=20261223" />
 
-  <img alt="TouHikari's Top Langs" src="https://github-readme-stats-six-ochre-79.vercel.app/api/top-langs/?username=TouHikari&count_private=true&layout=compact&langs_count=8&card_width=300&border_radius=10&theme=radical&v=20261025" />
+  <img alt="TouHikari's Top Langs" src="https://github-readme-stats-six-ochre-79.vercel.app/api/top-langs/?username=TouHikari&count_private=true&layout=compact&langs_count=8&card_width=300&border_radius=10&theme=radical&v=20261223" />
 </p>
 
 <p align="center">
-  <img alt="TouHikari's github activity graph" src="https://github-readme-activity-graph-lilac.vercel.app/graph?username=TouHikari&radius=10&theme=react-dark&v=20261025">
+  <img alt="TouHikari's github activity graph" src="https://github-readme-activity-graph-lilac.vercel.app/graph?username=TouHikari&radius=10&theme=react-dark&v=20261223">
 </p>
 
 ## Reach TouHikari
